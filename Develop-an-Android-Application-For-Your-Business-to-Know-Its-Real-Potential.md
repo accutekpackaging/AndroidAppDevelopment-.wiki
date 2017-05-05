@@ -12,6 +12,6 @@ This makes the [Android app development](http://dottechnologies.net/android-app)
 
 Make sure the company you are selecting for getting your job done ranks at the top when it comes to the reputation. Also, make sure the staff working there is highly skilled and develop the best application for your business that helps it scale heights. 
 
-**Summary – **The given article makes you aware of the popularity the Android applications are getting at the present time. 
+**Summary –** The given article makes you aware of the popularity the Android applications are getting at the present time. 
 
 **Resource Box -** The author of this article belongs to Dot Technologies, which is a leading software development company. The company offers different types of services such as website designing services, website development and mobile application  development. 
